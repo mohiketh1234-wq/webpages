@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohiketh.s - Modern Glassmorphism Personal Portfolio. Software Engineer & Creative Developer.">
+  <title>Mohiketh.s | Portfolio</title>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background blob effects -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#home" class="logo"><span class="gradient-text">mohiketh.s</span></a>
+      
+      <!-- Hamburger toggle for mobile -->
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Light/Dark Toggle -->
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle theme">
+          <!-- Moon Icon (Dark Mode active) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <!-- Sun Icon (Light Mode active) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HERO SECTION --- -->
+  <section class="hero" id="home">
+    <div class="glass-container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag">Welcome to my digital space</span>
+          <h1 class="hero-title">Hi, I'm <br><span class="gradient-text">Mohiketh.S</span></h1>
+          <p class="hero-subtitle">A passionate Software Engineer & Creative Developer. I build highly responsive web applications using modern visual designs and solid backend foundations.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span>Get In Touch</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="resume.pdf" download="Mohiketh_Resume.pdf" class="btn btn-secondary">
+              <span>Download Resume</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-container">
+          <div class="hero-img-wrapper">
+            <img src="assets/profile.png" alt="Mohiketh.s Profile Photo" class="hero-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- ABOUT ME & PERSONAL DETAILS --- -->
+  <section class="about" id="about">
+    <div class="glass-container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <!-- Text Block -->
+        <div class="glass-card about-card">
+          <div class="about-text">
+            <p>I am a computer science student with a strong foundation in modern web development technologies. I thrive at the intersection of complex coding architectures and interactive, pixel-perfect user designs.</p>
+            <p>My interest in technology started from creating small custom scripts and has evolved into designing scalable web systems. I am continuously refining my skills in frontend design frameworks, cloud deployment, and system performance.</p>
+            <p><strong>My Goal:</strong> To collaborate on high-impact projects that leverage software to solve complex everyday problems, while constantly seeking learning opportunities in emerging technologies.</p>
+          </div>
+        </div>
+        
+        <!-- Personal Details Block -->
+        <div class="glass-card details-card">
+          <h3 class="details-title">Personal Details</h3>
+          <div class="details-list">
+            <!-- Age -->
+            <div class="details-item">
+              <div class="details-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <div class="details-info">
+                <span class="details-label">Age</span>
+                <span class="details-value">20 Years</span>
+              </div>
+            </div>
+            <!-- Location -->
+            <div class="details-item">
+              <div class="details-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="details-info">
+                <span class="details-label">Location</span>
+                <span class="details-value">Bangalore, India</span>
+              </div>
+            </div>
+            <!-- Education -->
+            <div class="details-item">
+              <div class="details-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+              </div>
+              <div class="details-info">
+                <span class="details-label">Education</span>
+                <span class="details-value">B.Tech in Computer Science</span>
+              </div>
+            </div>
+            <!-- Email -->
+            <div class="details-item">
+              <div class="details-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="details-info">
+                <span class="details-label">Email</span>
+                <span class="details-value"><a href="mailto:mohiketh.s@example.com">mohiketh.s@example.com</a></span>
+              </div>
+            </div>
+            <!-- Phone -->
+            <div class="details-item">
+              <div class="details-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="details-info">
+                <span class="details-label">Phone</span>
+                <span class="details-value"><a href="tel:+919876543210">+91 98765 43210</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- SKILLS SECTION --- -->
+  <section class="skills" id="skills">
+    <div class="glass-container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="glass-card skill-card">
+          <div class="skill-info">
+            <span class="skill-name">Frontend Dev (HTML/CSS/JS)</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-percent="90"></div>
+          </div>
+        </div>
+        <!-- Skill 2 -->
+        <div class="glass-card skill-card">
+          <div class="skill-info">
+            <span class="skill-name">React / Next.js</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-percent="85"></div>
+          </div>
+        </div>
+        <!-- Skill 3 -->
+        <div class="glass-card skill-card">
+          <div class="skill-info">
+            <span class="skill-name">Node.js & Express</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-percent="80"></div>
+          </div>
+        </div>
+        <!-- Skill 4 -->
+        <div class="glass-card skill-card">
+          <div class="skill-info">
+            <span class="skill-name">Python & ML</span>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-percent="75"></div>
+          </div>
+        </div>
+        <!-- Skill 5 -->
+        <div class="glass-card skill-card">
+          <div class="skill-info">
+            <span class="skill-name">UI/UX Design (Figma)</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-percent="80"></div>
+          </div>
+        </div>
+        <!-- Skill 6 -->
+        <div class="glass-card skill-card">
+          <div class="skill-info">
+            <span class="skill-name">SQL & MongoDB</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar-bg">
+            <div class="skill-bar-fill" data-percent="85"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- PROJECTS SECTION --- -->
+  <section class="projects" id="projects">
+    <div class="glass-container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="glass-card project-card">
+          <div class="project-img-container">
+            <img src="assets/project1.png" alt="InsightDash Dashboard Preview" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">InsightDash Analytics</h3>
+            <p class="project-desc">A premium SaaS analytics dashboard that visualizes real-time business performance metrics, featuring custom charts and fluid interactive controls.</p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Chart.js</span>
+              <span class="project-tag">Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card">
+          <div class="project-img-container">
+            <img src="assets/project2.png" alt="ZenCart App Preview" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">ZenCart E-Commerce</h3>
+            <p class="project-desc">A modern, responsive e-commerce shopping client. Optimized for mobile viewports, it implements lightweight dynamic animations and local storage persistence.</p>
+            <div class="project-tags">
+              <span class="project-tag">Vanilla JS</span>
+              <span class="project-tag">CSS3 Grid</span>
+              <span class="project-tag">HTML5</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-card">
+          <div class="project-img-container">
+            <img src="assets/project3.png" alt="AuraAI Chatbot Preview" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">AuraAI Assistant</h3>
+            <p class="project-desc">An AI-powered smart assistant dashboard incorporating visual chat channels, text streams, and beautiful glassmorphism-themed conversational bubbles.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">WebSockets</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code</span>
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- HOBBIES & INTERESTS --- -->
+  <section class="hobbies" id="hobbies">
+    <div class="glass-container">
+      <h2 class="section-title">Hobbies & Interests</h2>
+      <div class="hobbies-grid">
+        <!-- Hobby 1 -->
+        <div class="glass-card hobby-card">
+          <div class="hobby-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline><line x1="12" y1="2" x2="12" y2="22"></line></svg>
+          </div>
+          <span class="hobby-name">Coding & Open Source</span>
+        </div>
+        <!-- Hobby 2 -->
+        <div class="glass-card hobby-card">
+          <div class="hobby-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          </div>
+          <span class="hobby-name">Photography</span>
+        </div>
+        <!-- Hobby 3 -->
+        <div class="glass-card hobby-card">
+          <div class="hobby-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"></rect><path d="M6 12h4m-2-2v4m7-2h.01M18 12h.01"></path></svg>
+          </div>
+          <span class="hobby-name">Gaming</span>
+        </div>
+        <!-- Hobby 4 -->
+        <div class="glass-card hobby-card">
+          <div class="hobby-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+          </div>
+          <span class="hobby-name">Music Production</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CONTACT ME --- -->
+  <section class="contact" id="contact">
+    <div class="glass-container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-grid">
+        <!-- Left Side Information -->
+        <div class="glass-card contact-info-card">
+          <div class="contact-info-top">
+            <h3>Let's collaborate!</h3>
+            <p>I am always open to exploring new engineering opportunities, project collaborations, or tech discussions. Send a message, and let's build something awesome together.</p>
+          </div>
+          <div class="contact-info-bottom">
+            <div class="social-links">
+              <!-- GitHub -->
+              <a href="#" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <!-- Twitter -->
+              <a href="#" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+              </a>
+              <!-- Instagram -->
+              <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="glass-card contact-form-card">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input" placeholder="Write your message here..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="border: none; width: 100%; justify-content: center;">
+              <span>Send Message</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+            
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="glass-container">
+      <p class="footer-text">© 2026 <span>mohiketh.s</span>. Designed with glassmorphic style. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
